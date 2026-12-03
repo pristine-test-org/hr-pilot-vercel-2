@@ -87,7 +87,7 @@ export default function LandingPage() {
                 href="/login"
                 className={cn(buttonVariants({ size: "lg" }), "bg-emerald-600 text-white hover:bg-emerald-700")}
               >
-                Get started free
+                Start your free trial
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
