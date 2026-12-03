@@ -83,8 +83,11 @@ export default function LandingPage() {
               stops living in spreadsheets and starts living in one place.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <Link href="/login" className={cn(buttonVariants({ size: "lg" }))}>
-                Log in to your workspace
+              <Link
+                href="/login"
+                className={cn(buttonVariants({ size: "lg" }), "bg-emerald-600 text-white hover:bg-emerald-700")}
+              >
+                Get started free
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
